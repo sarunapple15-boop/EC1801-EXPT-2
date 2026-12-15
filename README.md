@@ -107,6 +107,17 @@ Output
 # OUTPUT
 <img width="1275" height="762" alt="image" src="https://github.com/user-attachments/assets/58415c5b-fcb7-4750-b4c8-f138137d35dc" />
 <img width="1392" height="415" alt="image" src="https://github.com/user-attachments/assets/88a2000e-ab28-4845-9737-1acc0e8d3a13" />
+
+
+AND GATE:
+<img width="1200" height="1600" alt="AND GATE" src="https://github.com/user-attachments/assets/3cc853a3-23e5-47b7-b5f0-443f59f4f97a" />
+
+OR GATE :
+<img width="1200" height="1600" alt="OR GATE" src="https://github.com/user-attachments/assets/70daba8c-2040-49fc-90a0-b0228e2b7d11" />
+
+NOT GATE:
+<img width="1200" height="1600" alt="NOT GATE" src="https://github.com/user-attachments/assets/ce9899b3-c57a-4784-915a-1bd6d449a6eb" />
+
 # Viva-Voce Questions
 •	What is a logic gate?
 •	What are the basic logic gates in digital electronics?
